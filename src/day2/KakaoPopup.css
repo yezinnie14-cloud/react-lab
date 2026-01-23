@@ -1,0 +1,30 @@
+.mainpopup{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: space-between;
+}
+.menubtn{
+    width: 32px;
+    height: 32px;
+    background-color: black;
+    border-radius: 0.5rem;
+    span{
+        color: #fff;
+        border-radius: 3rem;
+    }
+    
+
+}
+.kakaopopup>.popup{
+    color: #fff;
+    background-color: #222;
+    border-radius: 0.5rem;
+    gap: 1rem;
+    font-size: 12px;
+    li{
+        border-bottom: 1px solid #555555;
+        
+        padding: 24px;
+    }
+}

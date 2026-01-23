@@ -1,0 +1,15 @@
+{
+
+"products":[
+    {"id": 1, "title":"마우스", "price": 15000, "img":"img-001 (1)"
+    },
+    {"id": 2, "title":"키보드", "price": 30000, "img":"img-001 (2)"
+    },
+    {"id": 3, "title":"헤드셋", "price": 45000, "img":"img-001 (3)"
+    },
+    {"id": 4, "title":"모니터", "price": 25000, "img":"img-001 (4)"
+    },
+    {"id": 5, "title":"노트북", "price": 65000, "img":"img-001 (5)"
+    }
+]
+}
